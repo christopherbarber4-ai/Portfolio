@@ -14,68 +14,81 @@ html {
 body {
     font-family: "MyCustomFont", system-ui, Arial, sans-serif;
     scroll-behavior: smooth;
-    background-color: #fbfbf3;
+    margin: 0px;
+
 
 
 
 }
 
 .container1 {
-    background-image: urL(assets/Earths-Reflections-on-the-Moon_WR_header-2200x1467.webp);
-    background-repeat: no-repeat;
-    background-position: center;
-    min-height: 1000px;
+   
     color: white;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     
 
-
 }
 
-
-
-.container h1 {
-    font-size: 100px;
-}
 
 .content1 {
+    display: flex;
+    margin-top: 60px;
+    background-color: #061d26;
     padding: 20px;
-    width: 50%;
+    width: 100%;
     align-content: end;
+    flex-direction: column;
+   
+
+}
+
+.content1sub{
+    background-image: url(assets/bakery1.jpg);
+ 
+   
 }
 
 .content2 {
+    background-color: #33464d;
     padding: 20px;
-    width: 50%;
+    width: 100%;
     align-content: end;
 }
+
 
 .content3 {
+    background-color: #061d26;
     padding: 20px;
-    width: 50%;
+    width: 100%;
     align-content: end;
 }
 
+.content4 {
+    background-color:   #33464d;
+    padding: 20px;
+    width: 100%;
+    align-content: end;
+}
 
 
 nav {
     display: flex;
-    padding: 20px 10px;
+    padding: 10px 10px;
     scroll-behavior: smooth;
     position: fixed;
-    top: 0;
     background-color: #d7caa9;
     width: 100%;
     color: black;
+    height: 60px;
 
 }
 
 nav p {
-    margin-left: 55%;
     color: rgba(4, 4, 4, 0.609);
     font-size: 50px;
-    margin: auto 30px 0px auto;
+    padding: 0px;
+    margin: auto 30px auto auto;
     /*box-shadow: 5px 10px 2px 1px rgba(32, 32, 38, 0.2);
 */
 
@@ -86,7 +99,7 @@ nav a {
     padding: 20px;
     text-decoration: none;
     color: black;
-}   
+}
 
 a:hover {
     color: grey;
@@ -112,16 +125,12 @@ nav a:hover::after {
 }
 
 
-footer{
+footer {
 
-    width: 100%;
-   
+
+
     background-color: #d7caa9;
-  
-   
 
-}
 
-footer p{
-   
+
 }
